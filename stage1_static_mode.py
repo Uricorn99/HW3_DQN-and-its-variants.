@@ -174,7 +174,8 @@ def train(num_episodes: int = 400, save_prefix: str = "stage1"):
 
 
 def _plot_metrics(rewards, losses, prefix):
-    out_dir = os.path.dirname(os.path.abspath(__file__))
+    out_dir = os.path.join(os.path.dirname(os.path.abspath(__file__)), "IMAGE")
+    os.makedirs(out_dir, exist_ok=True)
 
     plt.figure(figsize=(8, 4))
     plt.plot(rewards, label="Episode Reward", color="tab:blue", alpha=0.5)

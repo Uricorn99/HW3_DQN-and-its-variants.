@@ -32,8 +32,8 @@
 - **不採 PER**：獎勵密集 (每步 -1，到達目標 +10)，學習信號充足，無需優先級採樣。
 
 ### 4. 視覺化
-![Stage 1 Reward](stage1_reward.png)
-![Stage 1 Loss](stage1_loss.png)
+![Stage 1 Reward](IMAGE/stage1_reward.png)
+![Stage 1 Loss](IMAGE/stage1_loss.png)
 
 **預期解讀**：
 - *Reward*：應於 ~150 episode 內收斂至接近 +6 ~ +8 (最短路徑約 4 步至 6 步)，移動平均線平穩上升。
@@ -57,8 +57,8 @@
 - **不採 PER**：獎勵仍非稀疏，PER 帶來的取樣偏差修正成本 (IS weights、SumTree) 暫不必要。
 
 ### 4. 視覺化
-![Stage 2 Reward](stage2_reward.png)
-![Stage 2 Loss](stage2_loss.png)
+![Stage 2 Reward](IMAGE/stage2_reward.png)
+![Stage 2 Loss](IMAGE/stage2_loss.png)
 
 **預期解讀**：
 - *Reward*：移動平均應穩定爬升至正報酬 (約 +3 ~ +6)，比 Stage 1 起步較慢但最終穩定。
@@ -86,8 +86,8 @@
 - **Huber Loss + IS weighting**：對離群 TD 誤差更具魯棒性，與 PER 組合效果最佳。
 
 ### 4. 視覺化
-![Stage 3 Reward](stage3_reward.png)
-![Stage 3 Loss](stage3_loss.png)
+![Stage 3 Reward](IMAGE/stage3_reward.png)
+![Stage 3 Loss](IMAGE/stage3_loss.png)
 
 **預期解讀**：
 - *Reward*：早期長時間負報酬 (探索期)，~400 episode 後移動平均明顯抬升，最終穩定於正值區間 (+1 ~ +4)。
